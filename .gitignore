@@ -1,0 +1,17 @@
+# Never commit raw exports. Sanitize first, then save as *.sanitized.*
+*.xml
+!*.sanitized.xml
+*.key
+*.pem
+*.p12
+*.env
+.env*
+*secret*
+*token*
+*setup-key*
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+.vscode/
