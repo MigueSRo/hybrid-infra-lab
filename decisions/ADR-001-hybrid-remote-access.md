@@ -1,4 +1,4 @@
-# ADR-001: Hybrid remote access â€” NetBird for admin, Cloudflare for apps
+# ADR-001: Hybrid remote access — NetBird for admin, Cloudflare for apps
 
 **Status:** Accepted, implemented (Nov 2026)
 
